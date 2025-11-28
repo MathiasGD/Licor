@@ -49,14 +49,14 @@ const colunas: GridColDef[] = [
     headerName: "Quantidade disponível",
     width: 120,
     flex: 1,
-    valueGetter: (value, row) => row.estoque?.quantidadeDisponivel,
+    valueGetter: (_value, row) => row.estoque?.quantidadeDisponivel,
   },
   {
     field: "dataAtualizado",
     headerName: "Data atualizado",
     width: 120,
     flex: 1,
-    valueGetter: (value, row) =>
+    valueGetter: (_value, row) =>
       new Date(row.estoque?.dataAtualizado).toLocaleDateString(),
   },
 ];
