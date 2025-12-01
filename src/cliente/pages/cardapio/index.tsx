@@ -8,6 +8,7 @@ import {
   useDrinks,
   type Drink,
 } from "../../../services/geral";
+import { toast } from "react-toastify";
 
 // const drinks = [
 //   {
@@ -107,6 +108,7 @@ function Cardapio() {
                     cliente,
                     drinkId: drinkSelecionado.id,
                   });
+                  toast.success("Pedido realizado com sucesso");
                   setDrinkSelecionado(null);
                   drinksQuery.refetch();
                 }}
